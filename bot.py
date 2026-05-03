@@ -4,7 +4,7 @@ from telegram.ext import ApplicationBuilder, CommandHandler, MessageHandler, fil
 from groq import Groq
 
 TELEGRAM_TOKEN = "8779415778:AAHuOzy4lbN2gJXTCvP4_QDqrTBTA3TkOGc"
-GROQ_API_KEY = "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"
+GROQ_API_KEY = "KALID_INJA"
 
 groq_client = Groq(api_key=GROQ_API_KEY)
 
